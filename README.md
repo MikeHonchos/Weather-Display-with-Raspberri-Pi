@@ -1,3 +1,6 @@
+This is a weather display program that displays inside/outside temps in real time on a raspberry pi.
+This can also be done without a raspberry pi to, it just can't collect the inside data.
+
 This was just a fun project to see what I can build. This is my first time using tkinter, API's, and trying to import any kind of electronics. 
 I learned a lot about how API's work, how to pull data using python, how to constantly update code, more about how classes actually work, and how to tie in physical sensors into python.
 
